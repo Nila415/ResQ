@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;background:#f5f5f5}
+.header{background:#d32f2f;color:white;padding:15px;font-size:22px;font-weight:bold;text-align:center}
+.header span{font-size:12px;background:white;color:#d32f2f;padding:3px 8px;border-radius:10px}
+#map{height:350px;width:100%}
+.buttons{display:flex;justify-content:space-around;padding:15px}
+.buttons button{padding:15px 10px;border:none;border-radius:12px;color:white;font-size:16px;font-weight:bold;width:30%}
+.fire{background:#e53935}.amb{background:#fb8c00}.police{background:#1e88e5}
+#result{background:white;margin:0 15px;padding:15px;border-radius:10px;text-align:center;font-weight:bold}
+#installBtn{margin:15px;width:calc(100% - 30px);padding:12px;background:#222;color:white;border:none;border-radius:10px}
